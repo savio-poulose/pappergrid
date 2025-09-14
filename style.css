@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html, body {
+    overflow-x: hidden;
+}
+
+.orders {
+    text-align: center;
+    padding: 15px;
+    color: white;
+    height: 10px;
+    font-family: "Poppins", sans-serif;
+    border-bottom: 1px solid #fff9f92e;
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.fa-arrow-right {
+    color: white;
+    font-size: 12px;
+    background-color: transparent;
+
+}
+
+header {
+    background-color: rgb(18, 18, 18, 1);
+    color: rgb(225, 225, 225, 0.75);
+
+}
+
+.logo img {
+    height: 25px;
+}
+
+.navs ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style: none;
+}
+
+.fa-user {
+    font-size: 20px;
+    color: white;
+    background-color: transparent;
+}
+
+.fa-bag-shopping {
+    font-size: 20px;
+    color: white;
+    background-color: transparent;
+}
+
+nav {
+    background-color: rgb(18, 18, 18, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90px;
+    letter-spacing: 0.5px;
+   
+
+}
+
+.nav1 {
+
+    width: 50%;
+    padding: 150px;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.nav2 {
+
+    width: 50%;
+    gap: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+nav li:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.home {
+    color: white;
+    text-decoration: underline;
+}
+
+.fa-bag-shopping:hover {
+    font-size: 25px;
+}
+
+.fa-user:hover {
+    font-size: 25px;
+}
+
+.wrapper {
+    background-color: rgb(255, 255, 255);
+    height: 1200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+   
+}
+
+.row {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 370px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    
+}
+.box{
+    background-color: gray;
+    height: 355px;
+    
+    width: 355px;
+}
+.box img{
+    height: 355px;
+    
+}
+.author{
+    height: 530px;
+}
+.authorp{
+    position: absolute;
+    left: 360px;
+}
+.authorp img{
+    height: 530px;
+}
+.about{
+    position:absolute;
+    left: 840px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    height: 300px;
+}
+.note1{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+.note2{
+    font-family: "Poppins", sans-serif;
+    color: rgb(18, 18, 18, 0.7);
+    font-size: 19px;
+}
+.about-btn{
+    background-color: black;
+    color: white;
+    height: 48px;
+    width: 140px;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+footer{
+    background-color:rgb(18, 18, 18, 1);
+    height: 465px;
+    margin-top: 80px;
+}
+.contact{
+     color: rgb(225, 225, 225, 0.75); 
+     width: 100vw;
+     font-family: "Poppins", sans-serif;
+     height: 335px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 30px;
+     font-size: 18px;
+    
+}
+.us{
+   color: white;  
+}
+.contact a:hover{
+    text-decoration: underline;
+    color: white;
+
+}
+.service{
+    border-top:1px solid #fff9f92e ;
+    font-family: "Poppins", sans-serif;
+    color: rgb(225, 225, 225, 0.75) ;
+}
+.service ul{
+    height: 128px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    gap: 30px;
+
+}
+.service a:hover{
+    text-decoration: underline;
+    color: white;
+}
+
